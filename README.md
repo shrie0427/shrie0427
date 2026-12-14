@@ -1,6 +1,6 @@
 ### Hello there 👋
 
-- Experienced in Data analysis, Visualization, and Machine Learning
+- Experienced in Data analysis, Machine Learning and AI 
 - MIcrosoft Certified: Poewr BI Data Analyst Associate
 - Masters in Data Science at University of Sheffield, United Kingdom 👨‍💻
 - 5⭐ programmer at HackerRank
